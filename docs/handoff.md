@@ -39,13 +39,13 @@
 | Reusable or synthetic data, nothing from an employer | **Passing** | [Data sources](../data/README.md) |
 | Commits by the owner, with no AI co-author lines | **Passing** | `git log` |
 | Nothing published without approval | **Passing** | The code was published to GitHub only after the owner approved it. The app is not hosted |
+| Automated checks on Linux | **Passing** | [GitHub Actions](https://github.com/gonzaleznathan/stu-ai-data-scientist/actions) |
 
 ## Unverified
 
 | Item | Next step |
 |---|---|
 | Public hosting | Follow [deployment.md](deployment.md) after approval |
-| Automated checks on Linux | They run when the repository is first pushed to GitHub |
 | Clicking the download button by hand | Try it once |
 | The improved checker on new sentences | Write new questions and measure it |
 | Windows, and computers other than this Mac | Not tested |
