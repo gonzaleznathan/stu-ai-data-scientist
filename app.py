@@ -5,7 +5,7 @@ import os
 import streamlit as st
 
 from src import config
-from src.ui import about, ask
+from src.ui import about, ask, evaluation
 
 # Safe by default: real models are available only when the server is reachable just from this computer.
 if "STU_PUBLIC_DEMO" not in os.environ:
@@ -16,7 +16,7 @@ st.set_page_config(page_title=f"{config.NAME}: {config.TAGLINE}", page_icon="�
 st.title(f"🎓 {config.NAME}")
 st.markdown(f"**{config.TAGLINE}**")
 
-PAGES = {"Ask Stu": ask.page, "How it works": about.page}
+PAGES = {"Ask Stu": ask.page, "Evaluation": evaluation.page, "How it works": about.page}
 with st.sidebar:
     st.markdown(f"### 🎓 {config.NAME}")
     st.caption(config.TAGLINE)
