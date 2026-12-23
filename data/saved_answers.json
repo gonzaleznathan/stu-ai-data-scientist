@@ -43,6 +43,295 @@
   ]
  },
  {
+  "title": "A good answer: do heavier penguins have longer flippers?",
+  "dataset": "penguins",
+  "question": "How are flipper length and body mass related?",
+  "model": "qwen3.5:9b",
+  "recorded": "2026-12-23",
+  "replies": [
+   {
+    "data": {
+     "why": "The question asks for the relationship between two number columns, which is handled by the correlate tool.",
+     "can_answer": true,
+     "decline": "not_in_data",
+     "tool": "correlate",
+     "outcome": "flipper_length_mm",
+     "others": [
+      "body_mass_g"
+     ]
+    },
+    "seconds": 6.93
+   },
+   {
+    "data": {
+     "sentences": [
+      {
+       "text": "The analysis shows a strong positive relationship between flipper length and body mass.",
+       "facts": [
+        "n",
+        "r"
+       ]
+      },
+      {
+       "text": "For every additional gram of body mass, the flipper length increases by about 0.015 millimeters on average.",
+       "facts": [
+        "slope"
+       ]
+      },
+      {
+       "text": "We are very confident in this finding because the correlation estimate falls between 0.843 and 0.895.",
+       "facts": [
+        "ci_low",
+        "ci_high"
+       ]
+      }
+     ]
+    },
+    "seconds": 7.57
+   }
+  ]
+ },
+ {
+  "title": "A good answer: predicting who will subscribe, without cheating",
+  "dataset": "bank_marketing",
+  "question": "Can you predict who will subscribe?",
+  "model": "qwen3.5:9b",
+  "recorded": "2026-12-23",
+  "replies": [
+   {
+    "data": {
+     "why": "The question asks to predict a category ('subscribed') based on the available columns, which matches the classification tool.",
+     "can_answer": true,
+     "decline": "not_in_data",
+     "tool": "classification",
+     "outcome": "subscribed",
+     "others": []
+    },
+    "seconds": 7.17
+   },
+   {
+    "data": {
+     "sentences": [
+      {
+       "text": "The logistic regression model predicts subscription better than always guessing, achieving a balanced accuracy of 65.7% on held-out rows compared to the baseline's 50.0%. ",
+       "facts": [
+        "test_balanced_model",
+        "test_balanced_baseline"
+       ]
+      },
+      {
+       "text": "While the model correctly ranks subscribers with an ROC AUC of 0.733, it finds only 56.7% of actual subscribers and is right about just 22.5% of its positive guesses.",
+       "facts": [
+        "test_auc",
+        "test_recall",
+        "test_precision"
+       ]
+      },
+      {
+       "text": "This difference in performance between the model and baseline suggests the relationship between user features and subscription status is meaningful but not perfect.",
+       "facts": []
+      }
+     ]
+    },
+    "seconds": 10.68
+   }
+  ]
+ },
+ {
+  "title": "A good answer: education and subscribing",
+  "dataset": "bank_marketing",
+  "question": "Does the subscription rate vary by education level?",
+  "model": "qwen3.5:9b",
+  "recorded": "2026-12-23",
+  "replies": [
+   {
+    "data": {
+     "why": "The question asks whether a category (subscription) differs between groups defined by another category (education), which matches the compare_rates tool.",
+     "can_answer": true,
+     "decline": "not_in_data",
+     "tool": "compare_rates",
+     "outcome": "subscribed",
+     "others": [
+      "education"
+     ]
+    },
+    "seconds": 6.74
+   },
+   {
+    "data": {
+     "sentences": [
+      {
+       "text": "The subscription rate is related to education level, with tertiary education showing a higher share of subscribers at 14.3% compared to primary education at 9.4%.",
+       "facts": [
+        "rate[tertiary]",
+        "rate[primary]"
+       ]
+      },
+      {
+       "text": "Secondary education has a subscriber share of 10.6%, while the unknown group stands at 10.2%.",
+       "facts": [
+        "rate[secondary]",
+        "rate[unknown]"
+       ]
+      },
+      {
+       "text": "The analysis used data from 4,521 rows across four education groups and found a p-value of 0.002.",
+       "facts": [
+        "n",
+        "groups",
+        "p"
+       ]
+      }
+     ]
+    },
+    "seconds": 10.22
+   }
+  ]
+ },
+ {
+  "title": "A good answer: bad weather and bike rides",
+  "dataset": "bike_sharing",
+  "question": "Is ridership lower when the weather is bad?",
+  "model": "qwen3.5:9b",
+  "recorded": "2026-12-23",
+  "replies": [
+   {
+    "data": {
+     "why": "The question asks for a comparison of a number (ridership) between groups defined by weather conditions.",
+     "can_answer": true,
+     "decline": "not_in_data",
+     "tool": "compare_groups",
+     "outcome": "total_riders",
+     "others": [
+      "weather"
+     ]
+    },
+    "seconds": 6.14
+   },
+   {
+    "data": {
+     "sentences": [
+      {
+       "text": "Yes, ridership is lower when the weather is bad, with clear days averaging 4,877 total_riders compared to only 1,803 on light rain or snow days.",
+       "facts": [
+        "mean[clear]",
+        "mean[light rain or snow]"
+       ]
+      },
+      {
+       "text": "The groups differ by more than chance alone would easily explain (p < 0.001), and misty conditions also show lower ridership at an average of 4,036 total_riders.",
+       "facts": [
+        "mean[misty]",
+        "p"
+       ]
+      }
+     ]
+    },
+    "seconds": 10.21
+   }
+  ]
+ },
+ {
+  "title": "A good answer: admitting a prediction is weak",
+  "dataset": "bike_sharing",
+  "question": "Can you predict total riders from the weather?",
+  "model": "qwen3.5:9b",
+  "recorded": "2026-12-23",
+  "replies": [
+   {
+    "data": {
+     "why": "The question asks to predict a number column (total_riders) using another column (weather), which fits the regression tool.",
+     "can_answer": true,
+     "decline": "not_in_data",
+     "tool": "regression",
+     "outcome": "total_riders",
+     "others": [
+      "weather"
+     ]
+    },
+    "seconds": 6.3
+   },
+   {
+    "data": {
+     "sentences": [
+      {
+       "text": "The linear model predicts total riders better than always guessing the average.",
+       "facts": [
+        "test_error_model",
+        "test_error_baseline"
+       ]
+      },
+      {
+       "text": "Its typical error on 147 held-out rows is 2,219, compared with 2,290 for the baseline.",
+       "facts": [
+        "n_test",
+        "test_error_model",
+        "test_error_baseline"
+       ]
+      },
+      {
+       "text": "The model's R squared on held-out rows is -0.725, indicating a poor fit despite beating the baseline.",
+       "facts": [
+        "test_r2"
+       ]
+      }
+     ]
+    },
+    "seconds": 8.62
+   }
+  ]
+ },
+ {
+  "title": "A good answer: finding no link with coffee",
+  "dataset": "study_habits",
+  "question": "Is coffee related to exam score?",
+  "model": "qwen3.5:9b",
+  "recorded": "2026-12-23",
+  "replies": [
+   {
+    "data": {
+     "why": "The question asks about the relationship between two number columns, which is handled by the correlate tool.",
+     "can_answer": true,
+     "decline": "not_in_data",
+     "tool": "correlate",
+     "outcome": "exam_score",
+     "others": [
+      "coffee_cups"
+     ]
+    },
+    "seconds": 5.67
+   },
+   {
+    "data": {
+     "sentences": [
+      {
+       "text": "The data does not show a clear relationship between coffee_cups and exam_score.",
+       "facts": [
+        "n",
+        "r",
+        "p"
+       ]
+      },
+      {
+       "text": "We looked at 120 rows of data to find a correlation value of 0.113.",
+       "facts": [
+        "n",
+        "r"
+       ]
+      },
+      {
+       "text": "The p-value of 0.217 suggests there is no clear evidence that these two variables are linked.",
+       "facts": [
+        "p"
+       ]
+      }
+     ]
+    },
+    "seconds": 6.82
+   }
+  ]
+ },
+ {
   "title": "Caught: the AI contradicts itself about a prediction",
   "dataset": "bank_marketing",
   "question": "Before we pick up the phone, can we tell which clients will subscribe?",

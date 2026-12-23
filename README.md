@@ -41,7 +41,7 @@ python -m pip install -r requirements.txt
 streamlit run app.py --server.address localhost
 ```
 
-Without a language model, Stu runs in **demo mode**: simple written rules replace the AI, and the app says so. The calculations, warnings and checks are the same. **Real AI answers** in the sidebar replays saved model output.
+Without a language model, Stu runs in **demo mode**: simple written rules replace the AI, and the app says so. The calculations, warnings and checks are the same. **Real AI answers** in the sidebar replays 11 saved answers from real models: seven good ones, three caught mistakes and one refusal. They were picked as examples; the table above has the full scores.
 
 The `localhost` part keeps the app private to your computer and turns on real models. Without it, the app starts in public demo mode.
 
@@ -61,7 +61,7 @@ That one is about 6.6 GB and did best. `qwen2.5:7b` (4.7 GB) is lighter and fast
 scripts/check.sh
 ```
 
-This runs the linter and 180 tests without calling a model. The statistics are tested against published results, hand-worked examples and planted effects. One test uses the 1908 sleep data from the paper that introduced the t-test.
+This runs the linter and 186 tests without calling a model. The statistics are tested against published results, hand-worked examples and planted effects. One test uses the 1908 sleep data from the paper that introduced the t-test.
 
 To repeat the evaluation, run `PYTHONPATH=. python scripts/evaluate.py --out var/benchmark`. It took about 18 minutes here.
 

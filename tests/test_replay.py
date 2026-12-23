@@ -20,7 +20,8 @@ def test_each_title_tells_the_truth(title):
 
 
 def test_there_are_catches_a_good_answer_and_a_refusal():
-    assert sum(t.startswith("Caught") for t in SAVED) == 3 and len(SAVED) == 5
+    assert sum(t.startswith("Caught") for t in SAVED) == 3
+    assert sum(t.startswith("A good answer") for t in SAVED) == 7 and len(SAVED) == 11
 
 
 def test_replay_runs_out_politely():

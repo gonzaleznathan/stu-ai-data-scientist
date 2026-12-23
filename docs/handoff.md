@@ -38,7 +38,7 @@
 | Ollama only, no paid APIs | **Passing** | One provider, limited to this computer |
 | Reusable or synthetic data, nothing from an employer | **Passing** | [Data sources](../data/README.md) |
 | Commits by the owner, with no AI co-author lines | **Passing** | `git log` |
-| Nothing published without approval | **Passing** | No remote repository exists |
+| Nothing published without approval | **Passing** | The code was published to GitHub only after the owner approved it. The app is not hosted |
 
 ## Unverified
 
@@ -50,5 +50,5 @@
 | The improved checker on new sentences | Write new questions and measure it |
 | Windows, and computers other than this Mac | Not tested |
 
-Tested on macOS 26.6.2, Apple M1 Pro, Python 3.12.15 (Intel build), Ollama 0.33.3. All 180 tests also pass after a clean install from
-`requirements.txt`.
+Tested on macOS 26.6.2, Apple M1 Pro, Python 3.12.15 (Intel build), Ollama 0.33.3. All 186 tests pass. An earlier version with 180 tests
+also passed after a clean install from `requirements.txt`.
