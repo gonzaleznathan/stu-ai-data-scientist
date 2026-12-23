@@ -12,7 +12,8 @@ Nothing here comes from an employer or a private source.
 ## Changes made to the originals
 
 - **Penguins:** none.
-- **Bank:** semicolons became commas; `y` is now `subscribed` and `duration` is now `call_seconds`.
+- **Bank:** semicolons became commas; these columns were renamed for clarity: `y` to `subscribed`,
+  `duration` to `call_seconds`, `housing` to `housing_loan`, `loan` to `personal_loan` and `default` to `in_default`.
 - **Bikes:** number codes became words, columns were renamed, and `instant`, `yr`, `mnth`, `weekday` and `atemp` were removed.
   The original notes call season 1 "springer" (spring), but its dates run from 21 December to 20 March, so it is labeled winter here.
   `temperature`, `humidity` and `windspeed` are the source's scaled values, not everyday units.

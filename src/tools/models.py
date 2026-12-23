@@ -106,7 +106,7 @@ def regression(frame: pd.DataFrame, outcome: str, predictors: list[str]) -> Tool
     else:
         x_train, y_train = x, y
     models = {"Baseline (always the average)": DummyRegressor(), "Linear model": Ridge(alpha=1.0),
-              "Random forest": RandomForestRegressor(200, min_samples_leaf=3, random_state=config.SEED, n_jobs=-1)}
+              "Random forest": RandomForestRegressor(200, min_samples_leaf=3, random_state=config.SEED, n_jobs=config.JOBS)}
     errors = -_score(x_train, y_train, models, folds, "neg_mean_absolute_error")
     base, *others = models
     best = errors[others].mean().idxmin()
@@ -194,7 +194,7 @@ def classification(frame: pd.DataFrame, outcome: str, predictors: list[str]) -> 
     models = {"Baseline (always the most common)": DummyClassifier(strategy="most_frequent"),
               "Logistic regression": LogisticRegression(max_iter=2000, class_weight="balanced"),
               "Random forest": RandomForestClassifier(200, min_samples_leaf=3, class_weight="balanced",
-                                                      random_state=config.SEED, n_jobs=-1)}
+                                                      random_state=config.SEED, n_jobs=config.JOBS)}
     scores = 100 * _score(x_train, y_train, models, folds, "balanced_accuracy")
     base, *others = models
     best = scores[others].mean().idxmax()

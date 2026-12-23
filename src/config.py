@@ -16,6 +16,7 @@ MIN_ROWS = 10
 
 SEED = 1908  # the year Gosset published the t-test as "Student"
 ALPHA = 0.05
+JOBS = int(os.environ.get("STU_JOBS", "-1"))  # processor cores for model training; does not change results
 
 OLLAMA_URL = os.environ.get("STU_OLLAMA_URL", "http://127.0.0.1:11434")
 MODELS = [m.strip() for m in os.environ.get("STU_MODELS", "qwen2.5:1.5b,qwen2.5:7b,qwen3.5:9b").split(",") if m.strip()]

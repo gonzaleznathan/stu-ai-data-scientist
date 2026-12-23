@@ -36,7 +36,8 @@ def study_habits() -> pd.DataFrame:
 
 
 def bank(source: Path) -> pd.DataFrame:
-    return pd.read_csv(source, sep=";").rename(columns={"y": "subscribed", "duration": "call_seconds"})
+    return pd.read_csv(source, sep=";").rename(columns={
+        "y": "subscribed", "duration": "call_seconds", "housing": "housing_loan", "loan": "personal_loan", "default": "in_default"})
 
 
 def bikes(source: Path) -> pd.DataFrame:

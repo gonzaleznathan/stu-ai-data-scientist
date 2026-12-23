@@ -9,7 +9,7 @@ from tests.test_tools import codes
 
 def test_imbalanced_classes_are_judged_fairly():
     frame = load_sample("bank_marketing")
-    r = run_tool(frame, "classification", "subscribed", ["age", "balance", "housing", "poutcome"])
+    r = run_tool(frame, "classification", "subscribed", ["age", "balance", "housing_loan", "poutcome"])
     assert "imbalanced" in codes(r) and r.beats_baseline
     assert r.fact("test_balanced_baseline").value == pytest.approx(50)
     assert r.fact("test_accuracy_baseline").value == pytest.approx(88.5, abs=0.3)

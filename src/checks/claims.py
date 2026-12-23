@@ -36,6 +36,8 @@ class CheckedClaim:
     text: str
     matched: list[str] = field(default_factory=list)
     problems: list[str] = field(default_factory=list)
+    wrong_numbers: int = 0  # numbers that match nothing, or belong to a different group
+    miscited: int = 0  # real results, attached to the wrong source
 
     @property
     def ok(self) -> bool:
@@ -89,6 +91,7 @@ def _mask(text: str, names: list[str]) -> str:
     for name in sorted((n for n in names if re.search(r"\d", n)), key=len, reverse=True):
         text = re.sub(rf"(?<!\w){re.escape(name)}(?![\w%])", lambda m: "_" * len(m.group()), text)
     text = re.sub(r"\b95\s?%(?=[^.]*\b(confiden|interval))", "____", text)
+    text = re.sub(r"\b5(?=-fold)", "_", text)
     return re.sub(r"\b0?\.05\b(?=[^.]*\b(level|threshold|cut-?off))", "____", text)
 
 
@@ -98,6 +101,8 @@ def check_claim(claim: Claim, result: ToolResult, names: list[str] | None = None
     text = _mask(claim.text, names or [])
     levels = sorted({x for f in result.facts if (x := _level(f))})
     known = {f.key for f in result.facts}
+    if {"q1", "q3"} <= known:  # "25% are below 39.2" restates a percentile
+        text = re.sub(r"\b(25|50|75)\s?(%|percent\b)", lambda m: "_" * len(m.group()), text)
     cited = [f for f in result.facts if f.key in claim.facts]
     for key in claim.facts:
         if key not in known:
@@ -108,10 +113,13 @@ def check_claim(claim: Claim, result: ToolResult, names: list[str] | None = None
         if any(f in cited for f in right):
             checked.matched.append(shown)
         elif right:
+            checked.miscited += 1
             checked.problems.append(f"{shown} is a real result ({right[0].label}), but not the one this sentence cites.")
         elif hits:
+            checked.wrong_numbers += 1
             checked.problems.append(f"{shown} is a real result, but it belongs to a different group ({hits[0].label}).")
         else:
+            checked.wrong_numbers += 1
             checked.problems.append(f"{shown} does not match any computed result.")
 
     for m in NUMBER.finditer(text):
@@ -123,8 +131,10 @@ def check_claim(claim: Claim, result: ToolResult, names: list[str] | None = None
         if hits:
             checked.matched.append(m.group())
         else:
+            checked.wrong_numbers += 1
             checked.problems.append(f"“{m.group()}” does not match any computed count.")
     for m in DERIVED.finditer(text):
+        checked.wrong_numbers += 1
         checked.problems.append(f"“{m.group()}” is a comparison Stu did not compute.")
 
     negative = bool(NEGATIVE.search(text))
@@ -138,6 +148,8 @@ def check_claim(claim: Claim, result: ToolResult, names: list[str] | None = None
     denies = re.search(r"\b(not? (statistically )?significant|no (clear |real |significant )?(difference|relationship|link|correlation))\b", text, re.IGNORECASE)
     if denies and result.significant and not pairs_unclear:
         checked.problems.append("It says there is no clear result, but the test found one.")
+    if result.beats_baseline is None and re.search(r"\bbaseline\b", text, re.IGNORECASE):
+        checked.problems.append("It mentions a baseline, but this analysis did not compare any prediction models.")
     if result.beats_baseline is False and not negative and re.search(r"\b(beats?|outperform\w*|better than)\b", text, re.IGNORECASE):
         checked.problems.append("It says the model beats the baseline, but the check does not clearly support that.")
     return checked

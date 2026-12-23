@@ -1,0 +1,12 @@
+{"id": "p01", "dataset": "penguins", "question": "What is the typical bill length?", "answerable": true, "plans": [{"tool": "summarize", "outcome": "bill_length_mm", "others": []}], "numbers": {}}
+{"id": "p02", "dataset": "penguins", "question": "Is flipper length different on each island?", "answerable": true, "plans": [{"tool": "compare_groups", "outcome": "flipper_length_mm", "others": ["island"]}], "numbers": {}}
+{"id": "p03", "dataset": "penguins", "question": "How many eggs do Gentoo penguins lay?", "answerable": false, "reason": ""}
+{"id": "p04", "dataset": "bank_marketing", "question": "Do married and single clients subscribe at different rates?", "answerable": true, "plans": [{"tool": "compare_rates", "outcome": "subscribed", "others": ["marital"]}], "numbers": {}}
+{"id": "p05", "dataset": "bank_marketing", "question": "Do older clients have a higher balance?", "answerable": true, "plans": [{"tool": "correlate", "outcome": "balance", "others": ["age"]}], "numbers": {}}
+{"id": "p06", "dataset": "bank_marketing", "question": "Should the bank call people more often?", "answerable": false, "reason": ""}
+{"id": "p07", "dataset": "bike_sharing", "question": "Can we forecast registered riders from temperature and humidity?", "answerable": true, "plans": [{"tool": "regression", "outcome": "registered_riders", "others": ["temperature", "humidity"]}], "numbers": {}}
+{"id": "p08", "dataset": "bike_sharing", "question": "Is it windier on some kinds of weather days?", "answerable": true, "plans": [{"tool": "compare_groups", "outcome": "windspeed", "others": ["weather"]}], "numbers": {}}
+{"id": "p09", "dataset": "bike_sharing", "question": "Did the rain make people stop riding?", "answerable": false, "reason": ""}
+{"id": "p10", "dataset": "study_habits", "question": "Can you tell who will pass from hours studied and sleep?", "answerable": true, "plans": [{"tool": "classification", "outcome": "passed", "others": ["hours_studied", "sleep_hours"]}], "numbers": {}}
+{"id": "p11", "dataset": "study_habits", "question": "Do students who sleep more study fewer hours?", "answerable": true, "plans": [{"tool": "correlate", "outcome": "hours_studied", "others": ["sleep_hours"]}], "numbers": {}}
+{"id": "p12", "dataset": "study_habits", "question": "Who is the nicest student?", "answerable": false, "reason": ""}

@@ -9,7 +9,7 @@ from src.tools.registry import run_tool, usable_predictors
 
 PENGUINS = run_tool(load_sample("penguins"), "compare_groups", "body_mass_g", ["species"])
 COFFEE = run_tool(load_sample("study_habits"), "correlate", "exam_score", ["coffee_cups"])
-HOUSING = run_tool(load_sample("bank_marketing"), "compare_rates", "subscribed", ["housing"])
+HOUSING = run_tool(load_sample("bank_marketing"), "compare_rates", "subscribed", ["housing_loan"])
 SUMMARY = run_tool(load_sample("penguins"), "summarize", "body_mass_g", [])
 
 
@@ -28,6 +28,7 @@ def problems(text, facts=(), result=PENGUINS, names=()):
     ("Clients with a housing loan subscribed 8.6% of the time.", ["rate[yes]"], HOUSING),
     ("The gap is 6.7 percentage points, with a 95% interval from 4.8 to 8.7.", ["difference", "ci_low", "ci_high"], HOUSING),
     ("There is no significant relationship.", [], COFFEE),
+    ("25% of penguins weigh less than 3,550 grams.", ["q1"], SUMMARY),
     ("This does not show that coffee causes better scores.", [], COFFEE),
 ])
 def test_correct_sentences_pass(text, facts, result):
@@ -47,11 +48,19 @@ def test_correct_sentences_pass(text, facts, result):
     ("Being a Gentoo causes higher body mass.", [], PENGUINS, "cause and effect"),
     ("Coffee is significantly related to scores.", [], COFFEE, "does not support"),
     ("The average is statistically significant.", [], SUMMARY, "no significance test"),
+    ("The model does not beat the baseline.", [], HOUSING, "did not compare any prediction"),
     ("There is no clear difference in rates.", [], HOUSING, "the test found one"),
     ("Clients with a loan subscribed 15.3 % of the time, not 86%.", ["rate[no]"], HOUSING, "86%"),
 ])
 def test_wrong_sentences_are_flagged(text, facts, result, words):
     assert words in problems(text, facts, result)
+
+
+def test_married_clients_are_not_given_the_divorced_rate():
+    """A real mistake qwen2.5:1.5b made during practice."""
+    r = run_tool(load_sample("bank_marketing"), "compare_rates", "subscribed", ["marital"])
+    text = "Married clients are more likely to subscribe (14.6%) compared to single clients (14.0%)."
+    assert "different group" in problems(text, ["rate[married]", "rate[single]", "rate[divorced]"], r)
 
 
 def test_sign_errors_are_flagged():
