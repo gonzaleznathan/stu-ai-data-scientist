@@ -1,0 +1,9 @@
+{
+ "about": "Every explanation sentence from all three models was read against the computed result, with an AI coding assistant. These explanations quote real numbers but describe them wrongly, and the checker used for the original scores did not flag them.",
+ "wrong": [
+  {"model": "qwen2.5:1.5b", "id": "a16", "why": "Swapped the groups: said working days average 1,371 casual riders. That is days off."},
+  {"model": "qwen2.5:1.5b", "id": "a22", "why": "Added “per week” to the study hours. The data does not say what period the hours cover."},
+  {"model": "qwen2.5:7b", "id": "a26", "why": "Swapped the groups: said tutored students studied 9.76 hours. That is untutored students."},
+  {"model": "qwen3.5:9b", "id": "a24", "why": "Said the shares are “among those who passed”. They are pass rates within each study method."}
+ ]
+}

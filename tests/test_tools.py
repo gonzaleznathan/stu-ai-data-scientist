@@ -110,5 +110,5 @@ def test_bad_choices_are_refused(tool, outcome, others, words):
 
 def test_number_display():
     shown = [Fact("k", "", v, kind).display for v, kind in
-             [(1234.5, "number"), (123.45, "number"), (1.234, "number"), (0.1234, "number"), (0.00001, "p"), (12.34, "percent"), (4521, "count")]]
-    assert shown == ["1,234", "123.5", "1.23", "0.123", "less than 0.001", "12.3%", "4,521"]
+             [(1234.5, "number"), (123.45, "number"), (1.234, "number"), (0.1234, "number"), (0.00001, "p"), (12.34, "percent"), (4521, "count"), (0.000123, "number"), (-0.0045, "number")]]
+    assert shown == ["1,234", "123.5", "1.23", "0.123", "less than 0.001", "12.3%", "4,521", "0.00012", "-0.0045"]

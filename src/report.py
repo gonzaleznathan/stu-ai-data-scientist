@@ -36,6 +36,7 @@ def build_report(analysis: Analysis, quality: QualityReport, dataset: str, credi
     sentences = "".join(
         f'<p class="ok">✓ {_e(c.text)}</p>' if c.ok else
         f'<p class="flag">⚠ {_e(c.text)}<br><small>Flagged: {_e(" ".join(c.problems))}</small></p>' for c in analysis.explanation)
+    sentences += "".join(f'<p class="muted">Note: {_e(" ".join(c.notes))}</p>' for c in analysis.explanation if c.notes)
     cautions = "".join(f"<li>{_e(c.message)}</li>" for c in analysis.cautions) or "<li>No specific warnings were raised.</li>"
     findings = "".join(f"<li><b>{_e(f.level.title())}</b> {_e(f.column or 'Whole table')}: {_e(f.message)}</li>" for f in quality.findings)
     facts = pd.DataFrame({"Result": [f.label for f in result.facts], "Value": [f.display for f in result.facts]})

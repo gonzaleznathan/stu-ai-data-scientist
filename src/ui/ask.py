@@ -102,13 +102,15 @@ def _question(frame: pd.DataFrame, sample: str | None) -> str | None:
         st.session_state.last_pick = picked
     found, problem = models()
     options = [DEMO, *found]
-    default = options.index("qwen2.5:7b") if "qwen2.5:7b" in options else 0
+    best = next((m for m in ("qwen3.5:9b", "qwen2.5:7b") if m in options), DEMO)  # best scores in the evaluation first
+    default = options.index(best)
     left, right = st.columns([3, 1])
     question = left.text_input("Your question", key="question", max_chars=MAX_QUESTION, placeholder="For example: do these groups differ?")
     choice = right.selectbox("Who plans and explains", options, index=default, key="model")
     model = None if choice == DEMO else choice
     if model is None:
-        st.warning(f"**Demo mode: no AI is being used.** Simple written rules stand in for the language model. {plain(problem)}")
+        st.warning(f"**Demo mode: no AI is being used.** Simple written rules stand in for the language model. "
+                   f"To see what real models wrote, open **Real AI answers** in the sidebar. {plain(problem)}")
     if st.button("Ask Stu", type="primary", icon="🔎"):
         _reset()
         try:
@@ -176,9 +178,9 @@ def _plan(frame: pd.DataFrame, proposal: Proposal, sample: str | None, model: st
                 st.error(plain(exc))
 
 
-def _answer(analysis: Analysis, quality: QualityReport, title: str, sample: str | None) -> None:
+def show_answer(analysis: Analysis, quality: QualityReport, title: str, sample: str | None, heading: str = "5. The answer") -> None:
     result = analysis.result
-    st.subheader("5. The answer")
+    st.subheader(heading)
     st.markdown(f"#### {plain(result.headline)}")
     st.caption(f"Computed by Python. Method: {result.method}. {result.why}")
     fig, note = figure(result)
@@ -192,6 +194,8 @@ def _answer(analysis: Analysis, quality: QualityReport, title: str, sample: str 
         else:
             st.markdown(f"🚩 {plain(c.text)}")
             st.error("Stu flagged this sentence. " + plain(" ".join(c.problems)))
+        if c.notes:
+            st.info(plain(" ".join(c.notes)))
     total = len(analysis.explanation)
     st.caption(f"Python checked every number and claim: {total - analysis.flagged} of {total} sentences passed. "
                "Passing means the numbers match the results. It does not guarantee that the wording is perfect.")
@@ -225,7 +229,11 @@ def page() -> None:
         return
     _plan(frame, proposal, sample, model)
     if analysis := st.session_state.get("analysis"):
-        _answer(analysis, quality, title, sample)
+        show_answer(analysis, quality, title, sample)
+    show_record(proposal)
+
+
+def show_record(proposal: Proposal) -> None:
     st.subheader("Step-by-step record")
     for number, step in enumerate(proposal.record.steps, start=1):
         st.markdown(f"{number}. **{plain(step.title)}** · {plain(step.who)} · {plain(step.at)}  \n{plain(step.detail)}")

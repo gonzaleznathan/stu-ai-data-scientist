@@ -21,6 +21,10 @@ def tally(run: dict[str, Any], model: str, measure: str) -> tuple[int, int]:
     return sum(values), len(values)
 
 
+def rechecked(run: dict[str, Any]) -> bool:
+    return any("numbers_right_rechecked" in r for r in run["rows"])
+
+
 def percent(hits: int, total: int) -> str:
     low, high = wilson(hits, total)
     return f"{hits} / {total} ({100 * hits / total:.0f}%, 95% interval {100 * low:.0f} to {100 * high:.0f})" if total else "none"
@@ -57,6 +61,13 @@ def render_report(run: dict[str, Any]) -> str:
              "## Main results", "", "| Measure | " + " | ".join(f"`{m}`" for m in models) + " |", "|---|" + "---|" * len(models)]
     for measure, label in MEASURES.items():
         lines.append(f"| {label} | " + " | ".join(percent(*tally(run, m, measure)) for m in models) + " |")
+    if rechecked(run):
+        lines.append("| Reported correct numbers, after reading every sentence | "
+                     + " | ".join(percent(*tally(run, m, "numbers_right_rechecked")) for m in models) + " |")
+        lines += ["", "The first three rows use the scoring rules fixed before the run. Then every sentence was read against the results. The checker had "
+                  "flagged some true statements (such as “half of students study less than the median”) and missed some false ones (such as two "
+                  "real averages attached to the wrong groups). The last row corrects both, on the same saved sentences. The models were not run "
+                  "again. The mistakes found by reading are listed in `eval/reading_notes.json`."]
     info = {m: details(run, m) for m in models}
 
     def row(label: str, show) -> str:
@@ -79,7 +90,7 @@ def render_report(run: dict[str, Any]) -> str:
             for i, first in enumerate(models):
                 for second in models[i + 1:]:
                     a, b, p = compare(run, measure, first, second)
-                    lines.append(f"| {label} | `{first}` | `{second}` | {a} | {b} | {p:.3f} |")
+                    lines.append(f"| {label} | `{first}` | `{second}` | {a} | {b} | {'< 0.001' if p < 0.001 else f'{p:.3f}'} |")
     lines += ["", "## Planning mistakes", ""]
     for r in run["rows"]:
         good = r["right_analysis"] if r["answerable"] else r["right_decline"]
@@ -92,12 +103,13 @@ def render_report(run: dict[str, Any]) -> str:
     for r in run["rows"]:
         for s in r.get("explanation", []):
             if s["problems"]:
-                lines.append(f"- `{r['model']}` {r['id']}: “{short(s['text'])}” — {short(' '.join(s['problems']))}")
+                fixed = " *(No longer flagged after the checker fix.)*" if s.get("problems_rechecked") == [] else ""
+                lines.append(f"- `{r['model']}` {r['id']}: “{short(s['text'])}” — {short(' '.join(s['problems']))}{fixed}")
     return "\n".join(lines) + "\n"
 
 
 def write_csv(run: dict[str, Any], path: Path) -> None:
-    names = ["model", "id", "question", "answerable", "right_analysis", "right_decline", "numbers_right", "states_key_number", "declined",
+    names = ["model", "id", "question", "answerable", "right_analysis", "right_decline", "numbers_right", "numbers_right_rechecked", "states_key_number", "declined",
              "attempts", "plan_seconds", "explain_seconds", "error"]
     with path.open("w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, names, extrasaction="ignore")

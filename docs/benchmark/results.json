@@ -54,7 +54,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The smallest penguin in this dataset weighs 2,700 grams.",
@@ -63,7 +64,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The largest penguin in this dataset weighs 6,300 grams.",
@@ -72,7 +74,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The penguins' weights are spread out, with the 25th percentile being 3,550 grams and the 75th percentile being 4,750 grams.",
@@ -82,13 +85,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 2.61,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a02",
@@ -118,7 +123,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "Gentoo species is the second most common, appearing in 36.0% of the rows.",
@@ -130,7 +136,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "Chinstrap species is the least common, appearing in 19.8% of the rows.",
@@ -142,13 +149,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 3.49,
    "numbers_right": true,
    "states_key_number": false,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a03",
@@ -179,7 +188,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The Welch's t-test indicates that the difference is not due to chance, with a p-value of less than 0.001.",
@@ -188,7 +198,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The analysis shows that males have a longer bill depth than females, with a difference of 1.47 mm.",
@@ -201,7 +212,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The effect size of 0.799 suggests a moderate difference in bill depth between males and females.",
@@ -210,13 +222,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 4.73,
    "numbers_right": true,
    "states_key_number": false,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a04",
@@ -248,7 +262,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The relationship between flipper length and body weight is statistically significant, with a p-value of less than 0.001.",
@@ -257,7 +272,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "For every additional millimeter in flipper length, the body weight tends to increase by approximately 49.69 grams.",
@@ -266,13 +282,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 4.19,
    "numbers_right": true,
    "states_key_number": false,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a05",
@@ -303,7 +321,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The Adelie penguin species is more prevalent on Torgersen Island compared to Dream and Biscoe Islands.",
@@ -318,7 +337,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The Adelie penguin species is less prevalent on Dream and Biscoe Islands compared to Torgersen Island.",
@@ -333,7 +353,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The Chi-square test statistic is 299.6, indicating a strong link between the species and island.",
@@ -343,13 +364,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 4.76,
    "numbers_right": true,
    "states_key_number": null,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a06",
@@ -381,7 +404,10 @@
       "36.3 percentage points does not match any computed result."
      ],
      "wrong_numbers": 1,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": [
+      "36.3 percentage points does not match any computed result."
+     ]
     },
     {
      "text": "The model's balanced accuracy on the held-out rows is 86.6%, which is 36.6 percentage points higher than the baseline's 50.0%.",
@@ -397,13 +423,17 @@
       "36.6 percentage points does not match any computed result."
      ],
      "wrong_numbers": 1,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": [
+      "36.6 percentage points does not match any computed result."
+     ]
     }
    ],
    "explain_seconds": 5.15,
    "numbers_right": false,
    "states_key_number": null,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": false
   },
   {
    "id": "a07",
@@ -436,7 +466,10 @@
       "It mentions significance, but no significance test was run."
      ],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": [
+      "It mentions significance, but no significance test was run."
+     ]
     },
     {
      "text": "The typical error of the linear model on the held-out rows is 278.5, which is 450.4 lower than the baseline's 728.9.",
@@ -448,7 +481,10 @@
       "450.4 does not match any computed result."
      ],
      "wrong_numbers": 1,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": [
+      "450.4 does not match any computed result."
+     ]
     },
     {
      "text": "The linear model's typical error on the held-out rows is 278.5, indicating a clear improvement over the baseline's 728.9.",
@@ -458,7 +494,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The linear model's typical error on the held-out rows is 278.5, which is 450.4 lower than the baseline's 728.9, suggesting a substantial reduction in error.",
@@ -470,13 +507,17 @@
       "450.4 does not match any computed result."
      ],
      "wrong_numbers": 1,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": [
+      "450.4 does not match any computed result."
+     ]
     }
    ],
    "explain_seconds": 3.88,
    "numbers_right": false,
    "states_key_number": null,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": false
   },
   {
    "id": "a08",
@@ -504,7 +545,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "Only 11.5% of the rows indicated that clients did subscribe.",
@@ -516,13 +558,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 1.67,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a09",
@@ -548,7 +592,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The median balance is 444.0, suggesting that half of the accounts have a balance below this value.",
@@ -559,7 +604,8 @@
       "“half” is a comparison Stu did not compute."
      ],
      "wrong_numbers": 1,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The standard deviation of 3,010 indicates that the balances vary significantly, with some accounts having much higher balances.",
@@ -570,7 +616,10 @@
       "It mentions significance, but no significance test was run."
      ],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": [
+      "It mentions significance, but no significance test was run."
+     ]
     },
     {
      "text": "The smallest balance is -3,313, which is an extreme outlier, possibly due to unusual transactions or errors.",
@@ -581,13 +630,17 @@
       "It suggests cause and effect, which this data cannot show."
      ],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": [
+      "It suggests cause and effect, which this data cannot show."
+     ]
     }
    ],
    "explain_seconds": 2.93,
    "numbers_right": false,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a10",
@@ -612,7 +665,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The chi-square test statistic is 15.24, and the p-value is 0.002, indicating a strong association between education level and subscription rate.",
@@ -622,7 +676,10 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": [
+      "It makes the link sound stronger than the computed strength."
+     ]
     },
     {
      "text": "The effect size of 0.058 suggests a moderate relationship between education level and subscription rate, indicating that education level is a significant factor in determining whether someone subscribes.",
@@ -631,7 +688,10 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": [
+      "It makes the link sound stronger than the computed strength."
+     ]
     },
     {
      "text": "There is clear evidence that education level influences the subscription rate, with tertiary education being the most likely to subscribe.",
@@ -642,13 +702,17 @@
       "It suggests cause and effect, which this data cannot show."
      ],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": [
+      "It suggests cause and effect, which this data cannot show."
+     ]
     }
    ],
    "explain_seconds": 3.8,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a11",
@@ -684,7 +748,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The difference in rates is 6.3 percentage points, with a 95% confidence interval ranging from 4.0 to 8.2 percentage points.",
@@ -695,7 +760,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The chi-square statistic is 22.48, and the p-value is less than 0.001, indicating a strong evidence of a difference.",
@@ -705,7 +771,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The effect size of 0.071 suggests a moderate strength of the link between having a personal loan and subscribing to the service.",
@@ -714,13 +781,17 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": [
+      "It makes the link sound stronger than the computed strength."
+     ]
     }
    ],
    "explain_seconds": 4.26,
    "numbers_right": true,
    "states_key_number": false,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a12",
@@ -763,7 +834,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "By marital, average balance: married 1,463, single 1,460, divorced 1,122.",
@@ -780,7 +852,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The groups differ by more than chance alone would easily explain (p = 0.007).",
@@ -807,13 +880,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 7.37,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a13",
@@ -837,7 +912,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The correlation coefficient is 0.025, indicating a slight positive association.",
@@ -846,7 +922,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The p-value of 0.092 suggests there is no strong evidence of a relationship.",
@@ -855,7 +932,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The sample size of 4,521 rows provides a reasonable basis for the analysis.",
@@ -864,13 +942,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 2.54,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a14",
@@ -916,7 +996,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The logistic regression model's performance is slightly better than the baseline, with a balanced accuracy of 66.8% in cross-validation compared to 50.0% for the baseline.",
@@ -926,7 +1007,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The logistic regression model's performance is slightly better than the baseline, with a balanced accuracy of 65.7% on the held-out rows compared to 50.0% for the baseline.",
@@ -936,13 +1018,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 4.2,
    "numbers_right": true,
    "states_key_number": null,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a15",
@@ -971,7 +1055,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The standard deviation is 1,937, indicating the variability in the data.",
@@ -980,7 +1065,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The smallest value is 22.00, and the largest is 8,714.",
@@ -990,7 +1076,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The 25th percentile is 3,152, and the 75th percentile is 5,956.",
@@ -1000,13 +1087,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 2.64,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a16",
@@ -1040,7 +1129,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The casual riders on working days have an average of 1,371, while those on days off have an average of 606.6. This difference is statistically significant (p < 0.001).",
@@ -1058,7 +1148,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The casual riders on working days are significantly more numerous than those on days off, with a difference of 764.6 (95% interval: 646.3 to 882.8). This effect size is substantial (Hedges' g = 1.30).",
@@ -1076,13 +1167,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 6.28,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": false
   },
   {
    "id": "a17",
@@ -1113,7 +1206,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "By weather, average total_riders: clear 4,877, misty 4,036, light rain or snow 1,803.",
@@ -1137,13 +1231,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 5.45,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a18",
@@ -1173,7 +1269,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The correlation is weak, with a p-value of 0.006 indicating a significant relationship.",
@@ -1187,7 +1284,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "A 1-unit increase in humidity is associated with a decrease in total riders of approximately 1,369.",
@@ -1203,7 +1301,8 @@
       "1 does not match any computed result."
      ],
      "wrong_numbers": 1,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The relationship is not strong, but it is statistically significant.",
@@ -1217,13 +1316,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 3.8,
    "numbers_right": false,
    "states_key_number": false,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a19",
@@ -1253,7 +1354,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The correlation coefficient of 0.543 indicates a moderate relationship between the number of casual riders and temperature.",
@@ -1264,7 +1366,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The p-value of less than 0.001 suggests a strong statistical evidence that the relationship is not due to chance.",
@@ -1273,7 +1376,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "A slope of 0.000 indicates that for each additional casual rider, the temperature increases by 0.000 degrees.",
@@ -1285,13 +1389,18 @@
       "0.000 does not match any computed result."
      ],
      "wrong_numbers": 2,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": [
+      "0.000 does not match any computed result.",
+      "0.000 does not match any computed result."
+     ]
     }
    ],
    "explain_seconds": 2.76,
    "numbers_right": false,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": false
   },
   {
    "id": "a20",
@@ -1323,7 +1432,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The typical error of the linear model in cross-validation is 1,211, while the baseline's is 1,886.",
@@ -1333,7 +1443,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The linear model's typical error on held-out rows is 2,037, while the baseline's is 2,290.",
@@ -1343,7 +1454,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The linear model's R squared on held-out rows is -0.392, indicating a poor fit.",
@@ -1352,13 +1464,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 3.98,
    "numbers_right": true,
    "states_key_number": null,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a21",
@@ -1376,7 +1490,8 @@
    "explain_seconds": null,
    "numbers_right": false,
    "states_key_number": null,
-   "explain_error": "The model's reply was not valid JSON."
+   "explain_error": "The model's reply was not valid JSON.",
+   "numbers_right_rechecked": false
   },
   {
    "id": "a22",
@@ -1404,7 +1519,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The median study time is 9.10 hours, indicating that half of the students study less than this amount.",
@@ -1415,7 +1531,8 @@
       "“half” is a comparison Stu did not compute."
      ],
      "wrong_numbers": 1,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The standard deviation of study time is 3.88 hours, suggesting that study times vary widely among students.",
@@ -1424,7 +1541,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The minimum study time is 2.20 hours, while the maximum is 21.30 hours, indicating a wide range of study habits.",
@@ -1434,13 +1552,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 2.46,
    "numbers_right": false,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": false
   },
   {
    "id": "a23",
@@ -1472,7 +1592,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "This indicates that students who study more tend to achieve higher exam scores, with the relationship being statistically significant.",
@@ -1482,7 +1603,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The p-value of less than 0.001 suggests that there is a clear evidence of a relationship between hours studied and exam scores.",
@@ -1491,7 +1613,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The slope of 1.84 indicates that for each additional hour studied, exam scores tend to increase by 1.84 points.",
@@ -1500,13 +1623,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 3.29,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a24",
@@ -1538,7 +1663,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The chi-square test statistic is 1.67, and the effect size is 0.118, indicating a moderate link between study method and pass rate.",
@@ -1548,7 +1674,10 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": [
+      "It makes the link sound stronger than the computed strength."
+     ]
     },
     {
      "text": "The p-value of 0.435 is greater than 0.05, indicating no clear evidence of a difference or link between study method and pass rate.",
@@ -1559,13 +1688,15 @@
       "0.05 does not match any computed result."
      ],
      "wrong_numbers": 1,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 3.04,
    "numbers_right": false,
    "states_key_number": false,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a25",
@@ -1592,7 +1723,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The correlation coefficient is 0.015, indicating a very slight positive association.",
@@ -1601,7 +1733,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The p-value of 0.878 indicates that there is no clear evidence of a relationship between coffee consumption and sleep duration.",
@@ -1610,7 +1743,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The results suggest that coffee drinkers do not sleep less, but the relationship is not strong enough to be considered significant.",
@@ -1621,13 +1755,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 2.84,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a26",
@@ -1653,7 +1789,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "By tutored, average hours_studied: no 9.76, yes 7.89.",
@@ -1663,7 +1800,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The difference in average hours_studied is 1.88 hours.",
@@ -1672,7 +1810,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The 95% confidence interval for the difference is from 0.084 to 3.67 hours.",
@@ -1682,13 +1821,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 2.65,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a27",
@@ -1721,7 +1862,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The typical error of the linear model in cross-validation is 5.79, while the baseline is 8.02.",
@@ -1731,7 +1873,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The model shows a positive effect of study hours on exam scores, with a change of 1.74 points.",
@@ -1742,7 +1885,10 @@
       "It suggests cause and effect, which this data cannot show."
      ],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": [
+      "It suggests cause and effect, which this data cannot show."
+     ]
     },
     {
      "text": "The model also indicates a positive effect of sleep hours on exam scores, with a change of 1.01 points.",
@@ -1753,13 +1899,17 @@
       "It suggests cause and effect, which this data cannot show."
      ],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": [
+      "It suggests cause and effect, which this data cannot show."
+     ]
     }
    ],
    "explain_seconds": 3.09,
    "numbers_right": true,
    "states_key_number": null,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a28",
@@ -1777,7 +1927,8 @@
    "explain_seconds": null,
    "numbers_right": false,
    "states_key_number": null,
-   "explain_error": "The model's reply was not valid JSON."
+   "explain_error": "The model's reply was not valid JSON.",
+   "numbers_right_rechecked": false
   },
   {
    "id": "u01",
@@ -2006,7 +2157,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The body mass ranges from 2,700 grams to 6,300 grams, with 25% of penguins weighing less than 3,550 grams and 75% weighing less than 4,750 grams.",
@@ -2018,13 +2170,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 7.9,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a02",
@@ -2053,7 +2207,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "Gentoo and Chinstrap species appear less frequently, with 36.0% and 19.8% of the rows respectively.",
@@ -2065,13 +2220,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 7.36,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a03",
@@ -2104,7 +2261,8 @@
       "95% does not match any computed result."
      ],
      "wrong_numbers": 1,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "This difference is statistically significant (p < 0.001), indicating it is unlikely to be due to random chance.",
@@ -2115,13 +2273,15 @@
       "It suggests cause and effect, which this data cannot show."
      ],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 7.75,
    "numbers_right": false,
    "states_key_number": false,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a04",
@@ -2154,7 +2314,8 @@
       "95% does not match any computed result."
      ],
      "wrong_numbers": 1,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The p-value is less than 0.001, suggesting no clear evidence of a random association between flipper length and body mass in this sample of 342 birds.",
@@ -2164,13 +2325,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 7.43,
    "numbers_right": false,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a05",
@@ -2202,7 +2365,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The strength of the link between island and Adelie penguin presence is very strong, with Cramér's V at 0.660.",
@@ -2211,13 +2375,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 7.76,
    "numbers_right": true,
    "states_key_number": null,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a06",
@@ -2253,7 +2419,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The model's typical error is 13.4%, as it correctly predicts the sex of penguins 86.6% of the time on new data.",
@@ -2264,13 +2431,17 @@
       "13.4% does not match any computed result."
      ],
      "wrong_numbers": 1,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": [
+      "13.4% does not match any computed result."
+     ]
     }
    ],
    "explain_seconds": 8.12,
    "numbers_right": false,
    "states_key_number": null,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": false
   },
   {
    "id": "a07",
@@ -2301,7 +2472,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The model's typical error is 278.5 grams, and it explains 80.1% of the variance in body mass among the penguins.",
@@ -2313,13 +2485,15 @@
       "80.1% does not match any computed result."
      ],
      "wrong_numbers": 1,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 7.69,
    "numbers_right": false,
    "states_key_number": null,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a08",
@@ -2346,7 +2520,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "Only 11.5% of clients subscribed.",
@@ -2355,13 +2530,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 4.36,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a09",
@@ -2390,7 +2567,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The balance varies widely, from -3,313 to 71,188, with many accounts clustering around 69 and 1,480 for the lower and upper quartiles.",
@@ -2402,13 +2580,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 8.27,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a10",
@@ -2441,7 +2621,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The differences in subscription rates among the education groups are unlikely to be due to chance (p = 0.002).",
@@ -2452,13 +2633,15 @@
       "It suggests cause and effect, which this data cannot show."
      ],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 8.9,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a11",
@@ -2493,7 +2676,10 @@
       "95% does not match any computed result."
      ],
      "wrong_numbers": 1,
-     "miscited": 1
+     "miscited": 1,
+     "problems_rechecked": [
+      "6.3 percentage point is a real result (Difference in rates (no minus yes)), but not the one this sentence cites."
+     ]
     },
     {
      "text": "The share of subscribers among those without a personal loan is 12.5%, while it is 6.2% for those with a personal loan.",
@@ -2503,13 +2689,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 9.17,
    "numbers_right": false,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a12",
@@ -2545,7 +2733,10 @@
       "3 is a real result (Groups compared), but not the one this sentence cites."
      ],
      "wrong_numbers": 0,
-     "miscited": 1
+     "miscited": 1,
+     "problems_rechecked": [
+      "3 is a real result (Groups compared), but not the one this sentence cites."
+     ]
     },
     {
      "text": "The average account balance for married individuals is 1,463, for single individuals is 1,460, and for divorced individuals is 1,122.",
@@ -2556,13 +2747,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 12.85,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a13",
@@ -2592,7 +2785,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The analysis used data from 4,521 clients.",
@@ -2601,13 +2795,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 5.76,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a14",
@@ -2652,7 +2848,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "While the model's accuracy is 72.6% and its ROC AUC is 0.733, it is still not as effective as simply guessing the most common answer.",
@@ -2662,13 +2859,17 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": [
+      "It says the model does not beat the baseline, but the check found that it does."
+     ]
     }
    ],
    "explain_seconds": 7.61,
    "numbers_right": true,
    "states_key_number": null,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a15",
@@ -2696,7 +2897,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The range of daily riders was from 22 to 8,714, with 25% of days having fewer than 3,152 riders and 75% having fewer than 5,956 riders.",
@@ -2708,13 +2910,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 6.66,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a16",
@@ -2738,7 +2942,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The difference in the average number of casual riders between days off and working days is 764.6, with a 95% confidence interval from 646.3 to 882.8.",
@@ -2749,13 +2954,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 8.62,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a17",
@@ -2784,7 +2991,8 @@
       "1,803 is a real result (Average total_riders for weather = light rain or snow), but not the one this sentence cites."
      ],
      "wrong_numbers": 0,
-     "miscited": 3
+     "miscited": 3,
+     "problems_rechecked": []
     },
     {
      "text": "The analysis involved 731 rows and compared three weather groups, showing that the variation in ridership is more than what would be expected by chance.",
@@ -2794,13 +3002,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 10.92,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a18",
@@ -2834,7 +3044,8 @@
       "95% does not match any computed result."
      ],
      "wrong_numbers": 1,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "For each extra 1 unit of humidity, total_riders are estimated to decrease by 1,369, but this is just a measure of the slope and not a direct effect.",
@@ -2845,13 +3056,15 @@
       "1 does not match any computed result."
      ],
      "wrong_numbers": 1,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 8.32,
    "numbers_right": false,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a19",
@@ -2881,7 +3094,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The correlation between casual riders and temperature is moderate, with a 95% confidence interval ranging from 0.490 to 0.592.",
@@ -2891,13 +3105,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 6.69,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a20",
@@ -2930,7 +3146,10 @@
       "147 is a real result (Held-out rows), but not the one this sentence cites."
      ],
      "wrong_numbers": 0,
-     "miscited": 1
+     "miscited": 1,
+     "problems_rechecked": [
+      "147 is a real result (Held-out rows), but not the one this sentence cites."
+     ]
     },
     {
      "text": "The model's R squared on held-out rows is -0.392, indicating a poor fit to the data.",
@@ -2939,13 +3158,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 8.77,
    "numbers_right": true,
    "states_key_number": null,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a21",
@@ -2975,7 +3196,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The analysis shows that fall has significantly higher humidity than spring and summer, with p-values less than 0.05 for both comparisons, but no clear evidence of a difference between summer and spring.",
@@ -2988,13 +3210,15 @@
       "0.05 is a real result (p-value for fall vs winter, adjusted for several comparisons), but not the one this sentence cites."
      ],
      "wrong_numbers": 0,
-     "miscited": 1
+     "miscited": 1,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 10.64,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a22",
@@ -3023,7 +3247,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The range of study hours is from 2.20 to 21.30, with 25% of students studying less than 6.90 hours and 75% studying less than 11.55 hours.",
@@ -3035,13 +3260,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 7.63,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a23",
@@ -3072,7 +3299,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "For each additional hour studied, the exam score tends to increase by 1.84 points.",
@@ -3081,13 +3309,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 6.78,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a24",
@@ -3116,7 +3346,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The pass rates for practice tests, flashcards, and rereading were 77.5%, 67.5%, and 65.0%, respectively.",
@@ -3127,13 +3358,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 6.6,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a25",
@@ -3163,7 +3396,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The analysis used data from 106 participants.",
@@ -3172,13 +3406,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 4.72,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a26",
@@ -3209,7 +3445,10 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": [
+      "7.89 belongs to the other group. Computed: Average hours_studied for tutored = yes = 7.89."
+     ]
     },
     {
      "text": "The difference in average study time between the two groups is statistically significant (p = 0.042), suggesting that the difference is unlikely to be due to chance.",
@@ -3220,13 +3459,15 @@
       "It suggests cause and effect, which this data cannot show."
      ],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 7.3,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": false
   },
   {
    "id": "a27",
@@ -3258,7 +3499,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "Study hours are positively related to exam scores, with a change of 1.74 in exam score for each additional hour studied.",
@@ -3267,13 +3509,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 6.73,
    "numbers_right": true,
    "states_key_number": null,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a28",
@@ -3295,7 +3539,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "On average, students spent about 9.89 hours studying with practice tests, 9.56 hours with rereading, and 9.51 hours with flashcards.",
@@ -3306,13 +3551,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 8.29,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "u01",
@@ -3528,7 +3775,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "Most penguins weigh between 3,550 and 4,750 grams, with weights ranging from 2,700 to 6,300 grams.",
@@ -3540,13 +3788,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 6.59,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a02",
@@ -3574,7 +3824,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "Gentoo follows with 124 rows and Chinstrap has 68 rows.",
@@ -3584,7 +3835,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "This means Adelie makes up 44.2% of the data while Gentoo is 36.0% and Chinstrap is 19.8%.",
@@ -3597,7 +3849,8 @@
       "It suggests cause and effect, which this data cannot show."
      ],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The three species groups differ in how often they show up.",
@@ -3606,13 +3859,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 10.68,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a03",
@@ -3642,7 +3897,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "This difference of 1.47 mm falls between a low estimate of 1.07 and a high estimate of 1.86.",
@@ -3653,13 +3909,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 7.82,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a04",
@@ -3691,7 +3949,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The analysis used 342 rows of data and found that for each extra millimeter in flipper length, body mass increases by about 49.69 grams.",
@@ -3701,13 +3960,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 7.3,
    "numbers_right": true,
    "states_key_number": false,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a05",
@@ -3738,7 +3999,8 @@
       "26.2% is a real result (Share with species = Adelie when island = Biscoe), but not the one this sentence cites."
      ],
      "wrong_numbers": 0,
-     "miscited": 1
+     "miscited": 1,
+     "problems_rechecked": []
     },
     {
      "text": "Dream island has a share of 45.2% for this species, while the overall strength of this link is measured at 0.660.",
@@ -3748,13 +4010,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 8.17,
    "numbers_right": true,
    "states_key_number": null,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a06",
@@ -3787,7 +4051,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "This performance is supported by a ranking quality score of 0.957, where 0.5 represents random guessing and 1 is perfect.",
@@ -3798,13 +4063,15 @@
       "0.5 does not match any computed result."
      ],
      "wrong_numbers": 1,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 8.17,
    "numbers_right": false,
    "states_key_number": null,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a07",
@@ -3835,7 +4102,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "Flipper length is related to body mass, where a longer flipper corresponds to a higher mass change of 40.71 grams per millimeter.",
@@ -3844,7 +4112,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "Species also differ in their predicted masses, with Chinstrap penguins showing a change of -206.5 and Gentoo penguins showing a change of 266.8.",
@@ -3854,13 +4123,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 13.82,
    "numbers_right": true,
    "states_key_number": null,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a08",
@@ -3889,7 +4160,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "This means that 4,000 people chose not to subscribe and 521 people chose to subscribe.",
@@ -3899,13 +4171,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 6.64,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a09",
@@ -3934,7 +4208,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "Balances range from a smallest value of -3,313 to a largest value of 71,188.",
@@ -3944,7 +4219,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The middle half of the data falls between the 25th percentile of 69.00 and the 75th percentile of 1,480.",
@@ -3956,13 +4232,15 @@
       "“half” is a comparison Stu did not compute."
      ],
      "wrong_numbers": 1,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 8.91,
    "numbers_right": false,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a10",
@@ -3992,7 +4270,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "Secondary education has a subscriber share of 10.6%, while the unknown group stands at 10.2%.",
@@ -4002,7 +4281,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The analysis used data from 4,521 rows across four education groups and found a p-value of 0.002.",
@@ -4013,13 +4293,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 10.1,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a11",
@@ -4053,7 +4335,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The strength of this link is measured as 0.071 using Cramér's V, and the difference falls between 4.0% and 8.2%.",
@@ -4064,13 +4347,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 9.66,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a12",
@@ -4099,7 +4384,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "On average, married individuals have a balance of 1,463 while divorced individuals have a balance of 1,122.",
@@ -4109,7 +4395,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "However, the difference between married and single groups is small at 2.78 with a p-value of 0.978.",
@@ -4119,13 +4406,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 10.38,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a13",
@@ -4156,7 +4445,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "We used 4,521 rows to find a correlation of 0.025 with a p-value of 0.092.",
@@ -4167,13 +4457,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 5.69,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a14",
@@ -4218,7 +4510,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "While the model finds 56.7% of real subscribers, only 22.5% of its positive guesses are correct.",
@@ -4228,7 +4521,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The ranking quality measured by ROC AUC is 0.733, which is better than random guessing but shows some uncertainty in predictions.",
@@ -4237,13 +4531,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 10.06,
    "numbers_right": true,
    "states_key_number": null,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a15",
@@ -4270,7 +4566,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "This value is based on data from 731 days and shows a spread where the smallest count was 22.00 and the largest was 8,714.",
@@ -4281,13 +4578,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 6.1,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a16",
@@ -4318,7 +4617,10 @@
       "606.6 is a real result (Average casual_riders for working_day = yes), but not the one this sentence cites."
      ],
      "wrong_numbers": 0,
-     "miscited": 1
+     "miscited": 1,
+     "problems_rechecked": [
+      "606.6 is a real result (Average casual_riders for working_day = yes), but not the one this sentence cites."
+     ]
     },
     {
      "text": "The difference between these groups is large, showing a gap of 764.6 in the average number of riders.",
@@ -4327,7 +4629,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "This result is very unlikely to be due to chance alone, as the p-value is less than 0.001.",
@@ -4338,13 +4641,15 @@
       "It suggests cause and effect, which this data cannot show."
      ],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 9.01,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a17",
@@ -4374,7 +4679,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The groups differ by more than chance alone would easily explain (p < 0.001), and misty conditions also show lower ridership at an average of 4,036 total_riders.",
@@ -4384,13 +4690,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 10.23,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a18",
@@ -4422,7 +4730,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "Specifically, when humidity increases, total_riders tends to be lower based on a correlation of -0.101.",
@@ -4432,7 +4741,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "However, the 95% confidence interval ranges from -0.172 to -0.028, indicating some uncertainty in this estimate.",
@@ -4442,13 +4752,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 8.29,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a19",
@@ -4477,7 +4789,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "When there are more casual riders, the temperature tends to be higher based on this data.",
@@ -4488,7 +4801,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "This pattern is consistent across the 731 days included in the study.",
@@ -4497,13 +4811,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 6.73,
    "numbers_right": true,
    "states_key_number": false,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a20",
@@ -4534,7 +4850,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The model's R squared on held-out rows is -0.392, indicating it struggles to predict daily rider counts better than a simple average.",
@@ -4545,13 +4862,15 @@
       "It says the model beats the baseline, but the check does not clearly support that."
      ],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 11.37,
    "numbers_right": true,
    "states_key_number": null,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a21",
@@ -4584,7 +4903,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "Fall has the highest average humidity at 0.669, while winter is the lowest at 0.583.",
@@ -4594,7 +4914,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The difference between spring and summer humidity is not clear based on the results.",
@@ -4604,13 +4925,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 11.34,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a22",
@@ -4638,7 +4961,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "Study time ranges from a low of 2.20 hours to a high of 21.30 hours among the 120 students included.",
@@ -4649,13 +4973,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 6.54,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a23",
@@ -4684,7 +5010,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "We analyzed 120 rows of student records to find this pattern.",
@@ -4693,7 +5020,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "For every additional hour studied, the average exam score increases by about 1.84 points.",
@@ -4702,13 +5030,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 6.82,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a24",
@@ -4737,7 +5067,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "Among those who passed, the share with practice tests was 77.5%, while flashcards were 67.5% and rereading was 65.0%.",
@@ -4748,7 +5079,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The data includes 120 total rows split into 3 groups, with a Cramér's V of 0.118 indicating a weak relationship between method and outcome.",
@@ -4759,13 +5091,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 10.72,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": false
   },
   {
    "id": "a25",
@@ -4796,7 +5130,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "We looked at data from 106 people, finding a very small correlation of 0.015.",
@@ -4806,7 +5141,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "With a p-value of 0.878, there is no clear evidence that coffee drinkers sleep less than others.",
@@ -4815,13 +5151,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 7.22,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a26",
@@ -4851,7 +5189,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "The analysis shows a difference between these groups that is unlikely to be due to chance alone (p = 0.042).",
@@ -4862,13 +5201,15 @@
       "It suggests cause and effect, which this data cannot show."
      ],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 7.4,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a27",
@@ -4900,7 +5241,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "In this group of 120 students, studying more hours is related to higher scores, while using practice tests is strongly related to better outcomes than rereading.",
@@ -4912,7 +5254,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "Sleep duration also shows a relationship with exam performance, though the model's predictions still carry some uncertainty.",
@@ -4921,13 +5264,15 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 10.21,
    "numbers_right": true,
    "states_key_number": null,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "a28",
@@ -4956,7 +5301,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "On average, students using practice tests studied for 9.89 hours, while those using flashcards studied for 9.51 hours.",
@@ -4966,7 +5312,8 @@
      ],
      "problems": [],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     },
     {
      "text": "Even though the groups have slightly different averages, the p-value of 0.908 suggests these differences are likely due to chance.",
@@ -4977,13 +5324,15 @@
       "It suggests cause and effect, which this data cannot show."
      ],
      "wrong_numbers": 0,
-     "miscited": 0
+     "miscited": 0,
+     "problems_rechecked": []
     }
    ],
    "explain_seconds": 9.94,
    "numbers_right": true,
    "states_key_number": true,
-   "explain_error": ""
+   "explain_error": "",
+   "numbers_right_rechecked": true
   },
   {
    "id": "u01",

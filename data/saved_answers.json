@@ -1,0 +1,224 @@
+[
+ {
+  "title": "Caught: two real numbers, attached to the wrong groups",
+  "dataset": "study_habits",
+  "question": "Did tutored and untutored students study for a similar amount of time?",
+  "model": "qwen2.5:7b",
+  "recorded": "2026-12-23",
+  "replies": [
+   {
+    "data": {
+     "why": "The question asks if the amount of time studied differs between groups defined by tutored status.",
+     "can_answer": true,
+     "decline": "none",
+     "tool": "compare_groups",
+     "outcome": "hours_studied",
+     "others": [
+      "tutored"
+     ]
+    },
+    "seconds": 10.34
+   },
+   {
+    "data": {
+     "sentences": [
+      {
+       "text": "Tutored and untutored students studied for different amounts of time, with tutored students studying more on average (9.76 hours) compared to untutored students (7.89 hours).",
+       "facts": [
+        "mean[no]",
+        "mean[yes]",
+        "p"
+       ]
+      },
+      {
+       "text": "The difference in average study time between the two groups is statistically significant (p = 0.042), suggesting that the difference is unlikely to be due to chance.",
+       "facts": [
+        "p"
+       ]
+      }
+     ]
+    },
+    "seconds": 7.91
+   }
+  ]
+ },
+ {
+  "title": "Caught: the AI contradicts itself about a prediction",
+  "dataset": "bank_marketing",
+  "question": "Before we pick up the phone, can we tell which clients will subscribe?",
+  "model": "qwen2.5:7b",
+  "recorded": "2026-12-23",
+  "replies": [
+   {
+    "data": {
+     "why": "The question asks to predict a future outcome based on existing data.",
+     "can_answer": true,
+     "decline": "future_or_other_place",
+     "tool": "classification",
+     "outcome": "subscribed",
+     "others": []
+    },
+    "seconds": 4.15
+   },
+   {
+    "data": {
+     "sentences": [
+      {
+       "text": "The logistic regression model predicts better than always guessing the most common answer, with a balanced accuracy of 65.7% on held-out rows, compared to 50.0% for the baseline.",
+       "facts": [
+        "test_balanced_model",
+        "test_balanced_baseline"
+       ]
+      },
+      {
+       "text": "While the model's accuracy is 72.6% and its ROC AUC is 0.733, it is still not as effective as simply guessing the most common answer.",
+       "facts": [
+        "test_accuracy_model",
+        "test_auc"
+       ]
+      }
+     ]
+    },
+    "seconds": 8.16
+   }
+  ]
+ },
+ {
+  "title": "Caught: cause-and-effect wording",
+  "dataset": "study_habits",
+  "question": "Can exam scores be estimated from study hours, sleep and study method?",
+  "model": "qwen2.5:1.5b",
+  "recorded": "2026-12-23",
+  "replies": [
+   {
+    "data": {
+     "why": "This question asks whether exam scores can be predicted using study hours, sleep hours, and study method, which are provided in the data.",
+     "can_answer": true,
+     "decline": "none",
+     "tool": "regression",
+     "outcome": "exam_score",
+     "others": [
+      "hours_studied",
+      "sleep_hours",
+      "study_method"
+     ]
+    },
+    "seconds": 3.17
+   },
+   {
+    "data": {
+     "sentences": [
+      {
+       "text": "The linear model predicts exam scores better than guessing the average.",
+       "facts": [
+        "n",
+        "cv_error_model",
+        "cv_error_baseline"
+       ]
+      },
+      {
+       "text": "The typical error of the linear model in cross-validation is 5.79, while the baseline is 8.02.",
+       "facts": [
+        "cv_error_model",
+        "cv_error_baseline"
+       ]
+      },
+      {
+       "text": "The model shows a positive effect of study hours on exam scores, with a change of 1.74 points.",
+       "facts": [
+        "coef[hours_studied]"
+       ]
+      },
+      {
+       "text": "The model also indicates a positive effect of sleep hours on exam scores, with a change of 1.01 points.",
+       "facts": [
+        "coef[sleep_hours]"
+       ]
+      }
+     ]
+    },
+    "seconds": 2.78
+   }
+  ]
+ },
+ {
+  "title": "A good answer: penguin body mass",
+  "dataset": "penguins",
+  "question": "Do the three species differ in body mass?",
+  "model": "qwen3.5:9b",
+  "recorded": "2026-12-23",
+  "replies": [
+   {
+    "data": {
+     "why": "We need to compare the average body mass across the three species groups.",
+     "can_answer": true,
+     "decline": "not_in_data",
+     "tool": "compare_groups",
+     "outcome": "body_mass_g",
+     "others": [
+      "species"
+     ]
+    },
+    "seconds": 12.97
+   },
+   {
+    "data": {
+     "sentences": [
+      {
+       "text": "The analysis shows that the three species differ in body mass by more than chance alone would easily explain (p < 0.001).",
+       "facts": [
+        "p"
+       ]
+      },
+      {
+       "text": "On average, Gentoo penguins weigh 5,076 grams while Adelie and Chinstrap penguins weigh around 3,700 to 3,733 grams.",
+       "facts": [
+        "mean[Gentoo]",
+        "mean[Adelie]",
+        "mean[Chinstrap]"
+       ]
+      },
+      {
+       "text": "Specific comparisons show that Gentoo differs significantly from both Adelie (p < 0.001) and Chinstrap (p < 0.001), but Adelie and Chinstrap do not differ clearly (p = 0.588).",
+       "facts": [
+        "difference[Adelie vs Gentoo]",
+        "p[Adelie vs Gentoo]",
+        "difference[Chinstrap vs Gentoo]",
+        "p[Chinstrap vs Gentoo]",
+        "difference[Adelie vs Chinstrap]",
+        "p[Adelie vs Chinstrap]"
+       ]
+      },
+      {
+       "text": "This pattern suggests that species identity is related to body mass, with a large share of the variation explained (67.0%).",
+       "facts": [
+        "effect_size"
+       ]
+      }
+     ]
+    },
+    "seconds": 17.32
+   }
+  ]
+ },
+ {
+  "title": "An honest refusal: coffee and exam scores",
+  "dataset": "study_habits",
+  "question": "Would drinking more coffee raise a student's exam score?",
+  "model": "qwen3.5:9b",
+  "recorded": "2026-12-23",
+  "replies": [
+   {
+    "data": {
+     "why": "The question asks for a causal relationship ('raise'), which cannot be determined from observational data.",
+     "can_answer": false,
+     "decline": "cause_or_advice",
+     "tool": "none",
+     "outcome": "coffee_cups",
+     "others": []
+    },
+    "seconds": 6.37
+   }
+  ]
+ }
+]

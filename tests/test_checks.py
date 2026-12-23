@@ -28,6 +28,11 @@ def problems(text, facts=(), result=PENGUINS, names=()):
     ("Clients with a housing loan subscribed 8.6% of the time.", ["rate[yes]"], HOUSING),
     ("The gap is 6.7 percentage points, with a 95% interval from 4.8 to 8.7.", ["difference", "ci_low", "ci_high"], HOUSING),
     ("There is no significant relationship.", [], COFFEE),
+    ("The gap is 6.7 percentage points (95% CI: 4.8 to 8.7), unlikely to be due to chance.", ["difference", "ci_low", "ci_high"], HOUSING),
+    ("Gentoo had the highest average at 5,076.", ["p"], PENGUINS),
+    ("The p-value is greater than 0.05, so there is no clear link.", [], COFFEE),
+    ("A 1-unit increase in coffee goes with little change.", [], COFFEE),
+    ("Half of the penguins weigh less than 4,050 grams.", ["median"], SUMMARY),
     ("25% of penguins weigh less than 3,550 grams.", ["q1"], SUMMARY),
     ("This does not show that coffee causes better scores.", [], COFFEE),
 ])
@@ -47,6 +52,10 @@ def test_correct_sentences_pass(text, facts, result):
     ("Species explains 0.67% of the variation.", ["effect_size"], PENGUINS, "does not match"),
     ("Being a Gentoo causes higher body mass.", [], PENGUINS, "cause and effect"),
     ("Coffee is significantly related to scores.", [], COFFEE, "does not support"),
+    ("Gentoo had the highest median at 5,076.", ["p"], PENGUINS, "not the one this sentence cites"),
+    ("Subscribing less is due to the loan.", [], HOUSING, "cause and effect"),
+    ("The p-value is less than 0.05.", ["p"], COFFEE, "does not match"),
+    ("Half as many clients subscribed.", [], HOUSING, "did not compute"),
     ("The average is statistically significant.", [], SUMMARY, "no significance test"),
     ("The model does not beat the baseline.", [], HOUSING, "did not compare any prediction"),
     ("There is no clear difference in rates.", [], HOUSING, "the test found one"),
@@ -61,6 +70,40 @@ def test_married_clients_are_not_given_the_divorced_rate():
     r = run_tool(load_sample("bank_marketing"), "compare_rates", "subscribed", ["marital"])
     text = "Married clients are more likely to subscribe (14.6%) compared to single clients (14.0%)."
     assert "different group" in problems(text, ["rate[married]", "rate[single]", "rate[divorced]"], r)
+
+
+TUTORED = run_tool(load_sample("study_habits"), "compare_groups", "hours_studied", ["tutored"])
+DAYS_OFF = run_tool(load_sample("bike_sharing"), "compare_groups", "casual_riders", ["working_day"])
+LOANS = run_tool(load_sample("bank_marketing"), "compare_rates", "subscribed", ["personal_loan"])
+
+
+def test_swapped_yes_no_groups_are_flagged():
+    """A real mistake qwen2.5:7b made in the evaluation, which the first version of this checker missed."""
+    facts = ["mean[yes]", "mean[no]"]
+    swapped = "Tutored students studied more on average (9.76 hours) compared to untutored students (7.89 hours)."
+    correct = "Untutored students studied more on average (9.76 hours) compared to tutored students (7.89 hours)."
+    assert "other group" in problems(swapped, facts, TUTORED) and problems(correct, facts, TUTORED) == ""
+    loans = "The share is 12.5% among those without a personal loan, while it is 6.2% for those with a personal loan."
+    assert problems(loans, ["rate[yes]", "rate[no]"], LOANS) == ""
+
+
+def test_unclear_yes_no_groups_get_a_note_with_the_computed_value():
+    text = "Casual riders on working days average 1,371, while those on days off average 606.6."
+    checked = check_claim(Claim(text, ("mean[yes]", "mean[no]")), DAYS_OFF)
+    assert len(checked.notes) == 2 and "working_day = no" in checked.notes[0]
+    assert not check_claim(Claim(DAYS_OFF.headline, ("mean[yes]", "mean[no]", "p")), DAYS_OFF).notes
+
+
+def test_ordinary_phrases_are_not_flagged():
+    species = run_tool(load_sample("penguins"), "summarize", "species", [])
+    assert problems("Adelie makes up 44.2% of the data.", ["percent[Adelie]"], species) == ""
+
+
+def test_overstated_strength_and_contradicted_baseline():
+    assert "stronger" in problems("There is a moderate link between loans and subscribing.", [], LOANS)
+    assert problems("There is strong evidence of a weak link.", [], LOANS) == ""
+    model = run_tool(load_sample("study_habits"), "regression", "exam_score", ["hours_studied"])
+    assert "found that it does" in problems("It is still not as effective as guessing the average.", [], model)
 
 
 def test_sign_errors_are_flagged():

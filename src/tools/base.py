@@ -36,6 +36,8 @@ class Fact:
         size = abs(v)
         if size >= 1000:
             return f"{v:,.0f}"
+        if 0 < size < 0.01:  # keep two meaningful digits, so a small slope is not shown as 0.000
+            return f"{v:.{min(8, 1 - math.floor(math.log10(size)))}f}"
         return f"{v:.1f}" if size >= 100 else f"{v:.2f}" if size >= 1 else f"{v:.3f}"
 
 

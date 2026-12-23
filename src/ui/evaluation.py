@@ -8,7 +8,7 @@ import pandas as pd
 import streamlit as st
 
 from src import config
-from src.benchmark import MEASURES, details, percent, tally
+from src.benchmark import MEASURES, details, percent, rechecked, tally
 from src.ui.ask import plain
 
 PATH = config.ROOT / "docs" / "benchmark" / "results.json"
@@ -23,7 +23,10 @@ def page() -> None:
     models = list(run["models"])
     st.markdown("Each model answered the same 40 questions: 28 the data can answer, and 12 it cannot. The right answers were worked out "
                 f"separately, before any model ran. These are saved results from real models on {run['started'][:10]}, run on one Mac.")
-    st.dataframe(pd.DataFrame([{"Measure": label, **{m: percent(*tally(run, m, key)) for m in models}} for key, label in MEASURES.items()]),
+    measures = dict(MEASURES)
+    if rechecked(run):
+        measures["numbers_right_rechecked"] = "Reported correct numbers, after reading every sentence"
+    st.dataframe(pd.DataFrame([{"Measure": label, **{m: percent(*tally(run, m, key)) for m in models}} for key, label in measures.items()]),
                  hide_index=True, width="stretch")
     st.caption("The interval shows how far chance could move each score. When intervals overlap a lot, the difference may not be real. "
                "“Correct numbers” means the explanation quoted at least one number and none was wrong.")
@@ -52,6 +55,7 @@ def page() -> None:
         with st.container(border=True):
             st.markdown(f"**{plain(r['model'])}** · {'✅ right plan' if right else '❌ wrong plan'}  \n{plain(did)}")
             for s in r.get("explanation", []):
-                st.markdown(("🚩 " if s["problems"] else "✅ ") + plain(s["text"]))
-                if s["problems"]:
-                    st.caption("Flagged: " + plain(" ".join(s["problems"])))
+                problems = s.get("problems_rechecked", s["problems"])
+                st.markdown(("🚩 " if problems else "✅ ") + plain(s["text"]))
+                if problems:
+                    st.caption("Flagged: " + plain(" ".join(problems)))

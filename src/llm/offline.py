@@ -106,5 +106,5 @@ def explain_offline(result: ToolResult) -> list[Claim]:
     if result.significant:
         claims.append(Claim("This shows a pattern in the data. It does not show that one thing causes the other."))
     if result.beats_baseline is False:
-        claims.append(Claim("That means these columns do not hold enough reliable signal for a prediction you could lean on."))
+        claims.append(Claim("Any advantage was missing or did not hold up in every check, so Stu would not rely on this prediction."))
     return claims
