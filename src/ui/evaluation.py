@@ -8,7 +8,7 @@ import pandas as pd
 import streamlit as st
 
 from src import config
-from src.benchmark import MEASURES, details, percent, rechecked, tally
+from src.benchmark import MEASURES, details, rechecked, short_percent, tally
 from src.ui.ask import plain
 
 PATH = config.ROOT / "docs" / "benchmark" / "results.json"
@@ -25,10 +25,10 @@ def page() -> None:
                 f"separately, before any model ran. These are saved results from real models on {run['started'][:10]}, run on one Mac.")
     measures = dict(MEASURES)
     if rechecked(run):
-        measures["numbers_right_rechecked"] = "Reported correct numbers, after reading every sentence"
-    st.dataframe(pd.DataFrame([{"Measure": label, **{m: percent(*tally(run, m, key)) for m in models}} for key, label in measures.items()]),
-                 hide_index=True, width="stretch")
-    st.caption("The interval shows how far chance could move each score. When intervals overlap a lot, the difference may not be real. "
+        measures["numbers_right_rechecked"] = "Correct numbers, after reading every sentence"
+    st.table(pd.DataFrame([{"Measure": label, **{m: short_percent(*tally(run, m, key)) for m in models}}
+                           for key, label in measures.items()]).set_index("Measure"))
+    st.caption("Brackets show the 95% interval: how far chance could move each score. When intervals overlap a lot, the difference may not be real. "
                "“Correct numbers” means the explanation quoted at least one number and none was wrong.")
     info = {m: details(run, m) for m in models}
 
@@ -36,13 +36,13 @@ def page() -> None:
         return {m: show(info[m]) for m in models}
 
     st.markdown("**More detail**")
-    st.dataframe(pd.DataFrame([
+    st.table(pd.DataFrame([
         {"Detail": "Median time to plan", **cells(lambda d: f"{d['plan_seconds']:.1f} s")},
         {"Detail": "Median time to explain", **cells(lambda d: f"{d['explain_seconds']:.1f} s")},
         {"Detail": "Declined a question the data can answer", **cells(lambda d: f"{d['wrongly_declined']} / {d['answerable']}")},
         {"Detail": "No valid plan after one retry", **cells(lambda d: f"{d['invalid_plans']} / {d['questions']}")},
         {"Detail": "Sentences flagged by the checker", **cells(lambda d: f"{d['flagged']} / {d['sentences']}")},
-    ]), hide_index=True, width="stretch")
+    ]).set_index("Detail"))
 
     st.markdown("**Look at one question**")
     questions = {r["id"]: r["question"] for r in run["rows"]}

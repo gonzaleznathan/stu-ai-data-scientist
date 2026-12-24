@@ -30,6 +30,14 @@ def percent(hits: int, total: int) -> str:
     return f"{hits} / {total} ({100 * hits / total:.0f}%, 95% interval {100 * low:.0f} to {100 * high:.0f})" if total else "none"
 
 
+def short_percent(hits: int, total: int) -> str:
+    """The same score in fewer characters, so three models fit side by side."""
+    if not total:
+        return "none"
+    low, high = wilson(hits, total)
+    return f"**{hits} / {total}** ({100 * low:.0f}–{100 * high:.0f}%)"
+
+
 def details(run: dict[str, Any], model: str) -> dict[str, Any]:
     rows = [r for r in run["rows"] if r["model"] == model]
     asked = [r for r in rows if r["answerable"]]

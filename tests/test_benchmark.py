@@ -50,4 +50,6 @@ def test_evaluation_screen(monkeypatch, tmp_path):
     assert any("No evaluation" in i.value for i in app.info)
     path.write_text(json.dumps(RUN))
     app.run()
-    assert not app.exception and len(app.dataframe) == 2
+    assert not app.exception and len(app.table) == 2 and not app.dataframe  # tables that wrap, not ones that scroll sideways
+    main = app.table[0].value
+    assert list(main.columns) == list(RUN["models"]) and main.map(len).max().max() <= 24
