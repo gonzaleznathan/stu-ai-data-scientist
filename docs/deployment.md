@@ -1,6 +1,6 @@
 # Public hosting
 
-**Status: the code is on GitHub. The app is not hosted yet.** Hosting waits for the owner's approval.
+**Live at https://stu-ai-data-scientist.streamlit.app** since 23 December 2026, on Python 3.12.
 
 The public version runs in demo mode, without a language model. It includes the saved real model answers and the evaluation results.
 

@@ -2,6 +2,8 @@
 
 **An AI data scientist that checks its own work.**
 
+**[Open the live app](https://stu-ai-data-scientist.streamlit.app)** (no install or sign-in; it may take a moment to wake up). It runs in demo mode, without a live AI model. Choose **Real AI answers** to see what real models wrote.
+
 Ask a question about a dataset in plain English. A language model picks the analysis and explains the result. Tested Python code does all the math, then checks every number the model wrote.
 
 ![Stu flagging a sentence in which the AI swapped two groups](docs/images/caught-mistake.jpg)

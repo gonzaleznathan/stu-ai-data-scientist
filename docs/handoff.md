@@ -19,7 +19,7 @@
 | 4 | Models compared with a baseline using proper validation | **Passing** | Cross-validation, held-out rows, and time order for dated regression. Pure noise does not beat the baseline |
 | 5 | Visible step-by-step record | **Passing** | In the app and the report |
 | 6 | A person approves the plan first | **Passing** | `test_nothing_runs_without_approval` |
-| 7 | Downloadable report | **Passing** | Contents tested, and a report opened in a browser. Clicking the button by hand is unverified |
+| 7 | Downloadable report | **Passing** | Contents tested, a report opened in a browser, and the download checked on the live app |
 | 8 | Offline demo mode, clearly labeled | **Passing** | App tests run in this mode; checked in a browser |
 
 ## Evaluation
@@ -38,15 +38,14 @@
 | Ollama only, no paid APIs | **Passing** | One provider, limited to this computer |
 | Reusable or synthetic data, nothing from an employer | **Passing** | [Data sources](../data/README.md) |
 | Commits by the owner, with no AI co-author lines | **Passing** | `git log` |
-| Nothing published without approval | **Passing** | The code was published to GitHub only after the owner approved it. The app is not hosted |
+| Nothing published without approval | **Passing** | The code and the hosted app each went online only after the owner approved it |
 | Automated checks on Linux | **Passing** | [GitHub Actions](https://github.com/gonzaleznathan/stu-ai-data-scientist/actions) |
+| Public hosting | **Passing** | [Live app](https://stu-ai-data-scientist.streamlit.app): a question, saved AI answers, a prediction, an upload and a report download were tried |
 
 ## Unverified
 
 | Item | Next step |
 |---|---|
-| Public hosting | Follow [deployment.md](deployment.md) after approval |
-| Clicking the download button by hand | Try it once |
 | The improved checker on new sentences | Write new questions and measure it |
 | Windows, and computers other than this Mac | Not tested |
 
